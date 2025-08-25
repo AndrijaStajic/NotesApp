@@ -1,0 +1,239 @@
+/* GLOBALNO */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+}
+
+.app {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* NASLOV */
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+p {
+  text-align: center;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* INPUT POLJA I DUGMAD U FORMI */
+form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.imput1 {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.imput1:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+.imput2 {
+  width: 50px;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.submit-btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* SEARCH BAR I FILTER */
+input[type='text'][placeholder='Pretrazi beleske...'] {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input[type='text'][placeholder='Pretrazi beleske...']:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+label input[type="checkbox"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* OBRISI SVE DUGME */
+button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #dc3545;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+}
+
+/* NOTE LIST GRID */
+.note-list {
+  display: flex;
+  flex-direction: column;  /* jedna ispod druge */
+  gap: 15px;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0;
+}
+
+/* NOTE ITEM */
+.note {
+  padding: 14px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  word-break: break-word;
+}
+
+.note[data-color] {
+  border-left-color: var(--note-color, #007bff);
+}
+
+.note:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* PINOVANE BELESKE */
+.note[data-pinned='true'] {
+  border-left-color: #ffc107;
+}
+
+/* TEKST U NOTE */
+.note p, .note input[type="text"] {
+  font-size: 1rem;
+  margin: 0 0 15px 0;
+  color: #333;
+  flex-grow: 1;
+  outline: none;
+  border: none;
+  background: #f0f0f0;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+/* DUGMAD U NOTE */
+.note button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  margin-right: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.note[data-color] {
+  border-left-color: var(--note-color, #007bff);
+}
+
+.pin-btn {
+  background-color: #ffc107;
+  color: #fff;
+}
+
+.pin-btn:hover {
+  background-color: #e0a800;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+.edid-btn, .save-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.edid-btn:hover, .save-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ANIMACIJA PRIKAZA */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.note {
+  animation: fadeIn 0.3s ease;
+}
+
+/* STRANICE */
+.stranice-beleski {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+.stranice-beleski button {
+  background-color: #007bff;
+}
+
+.stranice-beleski button:hover {
+  background-color: #0056b3;
+}
+
+.stranice-beleski span {
+  font-weight: 600;
+  font-size: 1rem;
+}
